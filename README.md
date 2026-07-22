@@ -1,86 +1,63 @@
 # Hi, I'm Ken 👋
 
-SEO Lead | Aspiring Applied AI Engineer | Full Stack Developer in Training
+**Product Engineer | Applied AI Systems & Technical Product Leader**
 
-I'm an SEO and growth leader with 11+ years of experience driving organic traffic and building data-driven products across healthcare, real estate, e-commerce, and media. I use Python and SQL to solve real business problems — from scraping and transforming public datasets at scale to building AI-powered content tools. Currently expanding into full stack development and applied AI engineering through a Post-Bacc in Computer Science at Oregon State University, with a focus on JavaScript, modern web technologies, and AI-driven applications.
+I am a highly technical product and growth leader with 11+ years of experience scaling massive web architectures, building production data pipelines, and engineering high-impact user experiences. By combining a deep understanding of platform scale and performance observability with formal computer science foundations (Oregon State University), I build robust, metric-driven products. 
 
-Currently leading SEO, SEM, and AI-driven growth at Phreesia (MediFind.com) and building GAMRAPP on the side.
+My superpower is **AI-augmented engineering velocity**. As a daily power user of Claude Code and agentic workflows, I orchestrate multi-agent systems to write production code, automate developer tools, and architect data pipelines at a fraction of traditional sprint cycles. 
 
-## 🔧 What I Work With
+Currently leading AI-driven growth, data infrastructure, and discovery platforms at **Phreesia (MediFind.com)** while co-engineering **GAMRAPP** on the side.
 
-**Languages:** Python, SQL, JavaScript, TypeScript
+---
 
-**Full Stack:** Next.js, React, NextAuth, Drizzle ORM, Vercel, Node.js
+### 🔧 Core Stack & Architecture Focus
 
-**SEO & Analytics:** Google Analytics (GA4), Google Search Console, BigQuery, Screaming Frog, Botify, SEMrush, Ahrefs, Sistrix, Looker
+* **Languages & Scripting:** Python (Apache Airflow), SQL, JavaScript, TypeScript, Swift (iOS)
+* **Full-Stack Ecosystems:** Next.js, React, Node.js, NextAuth, Drizzle ORM, Supabase, Vercel
+* **Data, AI & Observability:** BigQuery, Elasticsearch, Datadog, SpeedCurve, Open-Source LLMs
+* **Platform Engineering:** Programmatic data ingestion, third-party API integration, client-side widget optimization, web performance (INP, Core Web Vitals), crawl architecture
 
-**Data & Automation:** Pandas, web scraping, data pipelines, A/B testing
+---
 
-**APIs & Integrations:** Steam API, IGDB API, Google One Tap, Steam OpenID
+### 🚀 Featured Production Engineering Work
 
-**AI/ML:** Open-source LLMs (GPT-2), prompt engineering, AI-assisted content workflows, Claude Code for AI-assisted development
+#### 🎮 GAMRAPP — Full Stack Contributor (Next.js / TypeScript / Drizzle)
+Active contributor to an enterprise-grade game discovery and collection platform. I leverage advanced AI-assisted development workflows with Claude Code to scope, architect, and ship high-priority user flows to production:
+* **Steam OpenID & Asset Sync:** Built full Steam authentication and library import workflows using `google-auth-library` and server-side JWT verification. Programmed API routes to map third-party Steam App IDs against the IGDB API with an automated play-state sync.
+* **30-Day DB Cache Layer:** Engineered a multi-device screenshot carousel utilizing custom relational database schemas and automated migrations via Drizzle ORM to cache external API payloads for 30 days.
+* **Crawl-Optimized Navigation:** Re-architected category discovery views to run on high-performance pagination, deploying self-referencing canonical URLs and crawler sequencing tags to maximize index efficiency.
 
-**Currently Learning:** Full stack development, applied AI engineering
+#### 🏥 Phreesia (MediFind.com) — Senior Product Growth Manager
+Orchestrate a cross-functional pod of software developers, data scientists, and UX designers to build highly scalable discovery and transaction frameworks:
+* **System Diagnostic Airflow Pipelines:** Engineered custom Apache Airflow data pipelines to aggregate comprehensive connection metrics, integrating dial-tracking fields to isolate and resolve failure paths in an internal Voice AI scheduler.
+* **Automated Data-Quality Pipelines:** Programmed automated Python scripts utilizing Insurance Payer APIs to transform raw data dumps into structured JSON payloads, driving live ingestion into BigQuery and Elasticsearch to refresh millions of provider records.
+* **Widget & Framework Optimization:** Refactored and optimized legacy client-side JavaScript finder widgets deployed across third-party B2B healthcare client ecosystems, mitigating runtime script bottlenecks. Led the core transition from infinite scroll to pagination, boosting site-wide crawl indexation by 66%.
 
-**Collaboration:** Jira, Agile/Scrum, cross-functional product pods
+#### 🛠️ Custom CLI Tooling & AI Integrations
+* **Jira Claude Code Agent Skill:** Created a custom Claude Code skill that interfaces natively with Jira APIs to parse sprint boards, automatically generate planning files for engineers, and accurately estimate ticket story points.
+* **Performance Validation CLI:** Developed a custom command-line interface tool that simulates Googlebot over HTTP/1 and HTTP/2, diagnosing TTFB server latency and cache misses at scale across thousands of production URLs.
 
-## 📌 Featured Projects
+---
 
-### GAMRAPP — Full Stack Contributions (Private Repo)
+### 📈 Proven Career Impact
 
-Active contributor to GAMRAPP, a game discovery and collection platform. Building production features using Next.js, TypeScript, NextAuth, and Drizzle ORM, deployed on Vercel. Features are built using AI-assisted development with Claude Code — I scope the features, architect the solutions, review the output, QA, and ship to production. Key PRs include:
+* Expanded organic search discovery from under 1M to 1.8M monthly visits at MediFind (66% growth in 90 days).
+* Scaled AI-driven engine referral traffic (GPT, Perplexity, Gemini) by over 70%.
+* Cut crawled-but-not-indexed URL bloat by 50% (saving 3 million server resource requests).
+* Managed the Google One Tap client integration, driving a 421% explosion in new user registration conversions.
+* Previously engineered and directed technical search platforms for **Zocdoc**, **OpenStore**, **What to Expect / BabyCenter**, and **Zillow (StreetEasy)**.
 
-**Steam Authentication & Library Import (Merged — 20 files changed, 11 commits)**
-Built full Steam sign-in and library import flow. Added Steam as a NextAuth CredentialsProvider using OpenID, created API routes for authentication and callback verification, and built a library import feature that matches Steam games to IGDB via external_games API. Users can sign up with Steam, link accounts from their profile, and import their full game library with automatic play status detection. Included DB schema changes and a SteamImportModal component.
+---
 
-**Google One Tap Sign-In (Open — 12 files changed)**
-Implemented Google One Tap authentication so unauthenticated users see a one-click sign-in prompt on any page without being redirected to /login. Built a new GoogleOneTap client component, added a NextAuth CredentialsProvider with server-side JWT verification using google-auth-library, and mounted it globally inside SessionProvider. Zero new env vars required — reuses the existing Google Client ID.
+### 🎓 Background & Credentials
 
-**Steam Screenshot Carousel (Open — 13 files changed)**
-Built a responsive screenshot carousel for game detail pages. Fetches Steam app IDs from IGDB, pulls screenshots from the Steam Store API with 30-day DB caching, and renders a GameScreenshotCarousel component with thumbnail strip (desktop), touch swipe + dots (mobile), keyboard navigation, and fade transitions. Added new columns to the cached_games schema with Drizzle migration.
+* **Post-Baccalaureate, Computer Science** — Oregon State University *(In Progress)*
+* **B.A. in English** — University of Central Florida, 2014
 
-**SEO-Optimized Pagination for Category Pages (Merged — 3 files changed)**
-Added pagination to genre and platform hub pages at 24 games per page. Implemented unique page titles, self-referencing canonical URLs, and rel="prev"/rel="next" link tags for proper crawler sequencing. Increased IGDB fetch limit from 50 to 200 games per category and built a Pagination component with prev/next arrows and ellipsis.
+---
 
-### GPT OSS Article Rewriter
+### 📫 Connect With Me
 
-A Python tool that uses an open-source GPT model to rewrite poorly formatted articles into clean, usable content. Built to automate content cleanup at scale for SEO workflows.
-
-### Florida Doctor Profile Data
-
-Data scraping initiative targeting public government health databases to gather fresh, accurate doctor profile information — enabling large-scale profile refreshes that improve search rankings and organic traffic.
-
-### 100 Days of Code (Python)
-
-My journey through the 100 Days of Code Python course. Includes custom solutions alongside course material — focused on building real programming fundamentals.
-
-### Snake Game
-
-Classic snake game built in Python as part of the 100 Days of Code challenge. A fun way to practice OOP and game logic.
-
-### Mail Merge
-
-Python automation script for generating personalized letters from templates — a practical tool for outreach and communications at scale.
-
-## 📈 What I've Done
-
-- Grew organic traffic from under 1M to 1.8M monthly visits at MediFind.com (66% increase in 90 days)
-- Drove 70%+ growth in AI-driven traffic (GPT, Perplexity, Gemini referrals)
-- Increased site-wide indexation by 66%, cutting crawled-but-not-indexed URLs from 6M to 3M
-- Led Google One Tap integration that boosted new user registrations by 421%
-- Built Python scripts to transform raw public data dumps into structured datasets for SEO at scale
-- Previously led SEO at Zocdoc, OpenStore, What to Expect / BabyCenter, and Zillow (StreetEasy)
-
-## 🎓 Background
-
-**Post-Bacc in Computer Science** — Oregon State University (in progress)
-
-**B.A. in English** — University of Central Florida, 2014
-
-## 📫 Let's Connect
-
-**LinkedIn:** linkedin.com/in/kennethom
-
-**Email:** k3noms@gmail.com
-
-**GAMRAPP:** gamrapp.com
+* **LinkedIn:** [://linkedin.com](https://www.://linkedin.com/)
+* **Email:** k3noms@gmail.com
+* **Production Product:** [gamrapp.com](https://gamrapp.com)
