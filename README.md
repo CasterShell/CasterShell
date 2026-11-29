@@ -1,28 +1,43 @@
-# Hi, I'm Ken 👋
+# Hi, I'm Kenneth Oms 👋
 
-**Product Engineer | Applied AI Systems & Technical Product Leader**
+**AI Engineer | Applied AI Systems, Agent Evaluation & Full-Stack Architecture**
 
-I am a highly technical product and growth leader with 11+ years of experience scaling massive web architectures, building production data pipelines, and engineering high-impact user experiences. By combining a deep understanding of platform scale and performance observability with formal computer science foundations (Oregon State University), I build robust, metric-driven products. 
+I build production AI systems with an emphasis on **evals, deterministic guardrails, protocol engineering (MCP / OAuth 2.1), and reliable full-stack infrastructure**. Combining 11+ years of experience scaling high-traffic web architectures and production data pipelines with formal Computer Science foundations (Oregon State University), I design agentic and data-intensive products that hold up under real-world failure modes.
 
-My superpower is **AI-augmented engineering velocity**. As a daily power user of Claude Code and agentic workflows, I orchestrate multi-agent systems to write production code, automate developer tools, and architect data pipelines at a fraction of traditional sprint cycles. 
+Currently leading AI-driven growth, data infrastructure, and discovery platforms at **Phreesia (MediFind.com)** while engineering **GoalRival**, **GAMRAPP**, and open-source AI agent tooling.
 
-Currently leading AI-driven growth, data infrastructure, and discovery platforms at **Phreesia (MediFind.com)** while co-engineering **GAMRAPP** on the side.
+---
+
+### 🤖 Open-Source AI Engineering & Systems Projects
+
+| Project | Focus | Highlights |
+|---|---|---|
+| [**agent-evals**](https://github.com/CasterShell/agent-evals) | Agent Evals & Guardrails | Sandboxed behavioral evaluation harness for coding agents, 24-case pre-tool security guardrail suite, LLM-as-a-judge rubric scorer, real-session reliability auditing, and local trace dashboard (Python). |
+| [**remote-mcp-server**](https://github.com/CasterShell/remote-mcp-server) | MCP Protocol & OAuth 2.1 | Remote Streamable HTTP MCP server (`2026-07-28` + `2025-11-25`) with a built-in OAuth 2.1 Authorization Server (PKCE S256, CIMD, DCR, RFC 9728 metadata), Zod output schemas, SSRF protection, gzip uploads, and on-host Whisper STT (Node.js). |
+| [**approval-gate-agent**](https://github.com/CasterShell/approval-gate-agent) | Human-in-the-Loop Safety | Zero-dependency webhook approval gate enforcing deterministic policy-as-code, HMAC-SHA256 verification, prompt-injection defense against spoofed pre-approvals, `ntfy` push notifications, and append-only audit logs (Node.js, 28 tests). |
+| [**autonomous-issue-runner**](https://github.com/CasterShell/autonomous-issue-runner) | Unattended Agent Runner | Autonomous issue-to-deploy supervisor loop with 3-tier autonomy boundaries (`AUT-0/1/2`), multi-encoding secret-exfiltration tripwires, TOCTOU-safe (`dev`/`ino`) file reads, and same-origin live deploy verification (Node.js). |
+| [**rig-morning-digest**](https://github.com/CasterShell/rig-morning-digest) | Agent Observability | Resident lane heartbeat, server-rendered status board, and overnight run-log digest service documented with Architecture Decision Records (Hono + TypeScript + JSX). |
 
 ---
 
 ### 🔧 Core Stack & Architecture Focus
 
-* **Languages & Scripting:** Python (Apache Airflow), SQL, JavaScript, TypeScript, Swift (iOS)
-* **Full-Stack Ecosystems:** Next.js, React, Node.js, NextAuth, Drizzle ORM, Supabase, Vercel
-* **Data, AI & Observability:** BigQuery, Elasticsearch, Datadog, SpeedCurve, Open-Source LLMs
-* **Platform Engineering:** Programmatic data ingestion, third-party API integration, client-side widget optimization, web performance (INP, Core Web Vitals), crawl architecture
+* **AI Systems & Evals:** Model Context Protocol (MCP), OAuth 2.1, Agent Evaluation Harnesses, LLM-as-a-Judge, Pre-Tool Security Guardrails, Human-in-the-Loop Workflows, Whisper / Open-Source LLMs
+* **Languages:** Python, TypeScript, JavaScript, SQL, Swift, Kotlin
+* **Full-Stack & Data:** Next.js, React, Node.js, Hono, Drizzle ORM, Supabase (Postgres / Auth / RLS), Apache Airflow, BigQuery, Elasticsearch, Vercel
+* **Reliability & Platform Engineering:** CI/CD (GitHub Actions), Incident Postmortems, SSRF & Credential Isolation, Datadog, SpeedCurve, Core Web Vitals, Crawl Architecture
 
 ---
 
 ### 🚀 Featured Production Engineering Work
 
-#### 🎮 GAMRAPP — Full Stack Contributor (Next.js / TypeScript / Drizzle)
-Active contributor to an enterprise-grade game discovery and collection platform. I leverage advanced AI-assisted development workflows with Claude Code to scope, architect, and ship high-priority user flows to production:
+#### 🚴 GoalRival — Founder & Full-Stack Engineer *(Private Production App — [goalrival.com](https://goalrival.com))*
+Production cycling trail discovery and gamified weekly-goal platform built on **Next.js 16, Supabase (Postgres/Auth/RLS), and Python geospatial pipelines**:
+* **Reliability & CI Discipline:** 60 automated test suites (TypeScript, Python, and Playwright E2E), 3 GitHub Actions pipelines (unit checks, PR system-recap enforcement, and automated 2-hour Supabase health alerting via `ntfy`), plus documented production Postgres/Supabase incident postmortems and hot-path indexing migrations.
+* **Geospatial Data Pipelines:** Automated OpenStreetMap and Wikipedia enrichment pipelines generating elevation profiles, cue sheets, and trail safety scores across thousands of statically cached pages.
+
+#### 🎮 GAMRAPP — Full-Stack Contributor *(Next.js / TypeScript / Drizzle / iOS / Android — [gamrapp.com](https://gamrapp.com))*
+Active contributor to a multi-platform game discovery and collection product:
 * **Steam OpenID & Asset Sync:** Built full Steam authentication and library import workflows using `google-auth-library` and server-side JWT verification. Programmed API routes to map third-party Steam App IDs against the IGDB API with an automated play-state sync.
 * **30-Day DB Cache Layer:** Engineered a multi-device screenshot carousel utilizing custom relational database schemas and automated migrations via Drizzle ORM to cache external API payloads for 30 days.
 * **Crawl-Optimized Navigation:** Re-architected category discovery views to run on high-performance pagination, deploying self-referencing canonical URLs and crawler sequencing tags to maximize index efficiency.
@@ -33,9 +48,8 @@ Orchestrate a cross-functional pod of software developers, data scientists, and 
 * **Automated Data-Quality Pipelines:** Programmed automated Python scripts utilizing Insurance Payer APIs to transform raw data dumps into structured JSON payloads, driving live ingestion into BigQuery and Elasticsearch to refresh millions of provider records.
 * **Widget & Framework Optimization:** Refactored and optimized legacy client-side JavaScript finder widgets deployed across third-party B2B healthcare client ecosystems, mitigating runtime script bottlenecks. Led the core transition from infinite scroll to pagination, boosting site-wide crawl indexation by 66%.
 
-#### 🛠️ Custom CLI Tooling & AI Integrations
-* **Jira Claude Code Agent Skill:** Created a custom Claude Code skill that interfaces natively with Jira APIs to parse sprint boards, automatically generate planning files for engineers, and accurately estimate ticket story points.
-* **Performance Validation CLI:** Developed a custom command-line interface tool that simulates Googlebot over HTTP/1 and HTTP/2, diagnosing TTFB server latency and cache misses at scale across thousands of production URLs.
+#### 🌊 Kenning — Applied Vision Evaluation Research *(Private)*
+Two-part empirical benchmark testing multimodal vision models against classical formulas on fixed coastal inlet cameras, featuring blind shuffled human labeling, append-only scoring harnesses, deterministic day-draw sampling, and **762 unit tests** running in CI.
 
 ---
 
@@ -58,6 +72,5 @@ Orchestrate a cross-functional pod of software developers, data scientists, and 
 
 ### 📫 Connect With Me
 
-* **LinkedIn:** [://linkedin.com](https://www.://linkedin.com/)
-* **Email:** k3noms@gmail.com
-* **Production Product:** [gamrapp.com](https://gamrapp.com)
+* **LinkedIn:** [linkedin.com/in/kennethom](https://www.linkedin.com/in/kennethom/)
+* **Live Products:** [goalrival.com](https://goalrival.com) · [gamrapp.com](https://gamrapp.com)
