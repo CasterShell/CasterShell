@@ -12,11 +12,21 @@ Currently leading AI-driven growth, data infrastructure, and discovery platforms
 
 | Project | Focus | Highlights |
 |---|---|---|
+| [**blind-vlm-eval**](https://github.com/CasterShell/blind-vlm-eval) | Multimodal VLM Evals | Blind shuffled append-only human labeling UI, canary-verified isolated VLM batch scorer, LODO fold-scaled baselines, and hard anti-leakage guards (Python, 112 tests). |
 | [**agent-evals**](https://github.com/CasterShell/agent-evals) | Agent Evals & Guardrails | Sandboxed behavioral evaluation harness for coding agents, 24-case pre-tool security guardrail suite, LLM-as-a-judge rubric scorer, real-session reliability auditing, and local trace dashboard (Python). |
 | [**remote-mcp-server**](https://github.com/CasterShell/remote-mcp-server) | MCP Protocol & OAuth 2.1 | Remote Streamable HTTP MCP server (`2026-07-28` + `2025-11-25`) with a built-in OAuth 2.1 Authorization Server (PKCE S256, CIMD, DCR, RFC 9728 metadata), Zod output schemas, SSRF protection, gzip uploads, and on-host Whisper STT (Node.js). |
 | [**approval-gate-agent**](https://github.com/CasterShell/approval-gate-agent) | Human-in-the-Loop Safety | Zero-dependency webhook approval gate enforcing deterministic policy-as-code, HMAC-SHA256 verification, prompt-injection defense against spoofed pre-approvals, `ntfy` push notifications, and append-only audit logs (Node.js, 28 tests). |
 | [**autonomous-issue-runner**](https://github.com/CasterShell/autonomous-issue-runner) | Unattended Agent Runner | Autonomous issue-to-deploy supervisor loop with 3-tier autonomy boundaries (`AUT-0/1/2`), multi-encoding secret-exfiltration tripwires, TOCTOU-safe (`dev`/`ino`) file reads, and same-origin live deploy verification (Node.js). |
+| [**pr-recap-gate**](https://github.com/CasterShell/pr-recap-gate) | AI PR Governance CI | Zero-dependency GitHub Actions gate for AI-assisted PRs: enforces reversibility (`One-way`/`Two-way` door), required sections, and longest-prefix subsystem impact coverage with config drift detection (Python, 24 tests). |
 | [**rig-morning-digest**](https://github.com/CasterShell/rig-morning-digest) | Agent Observability | Resident lane heartbeat, server-rendered status board, and overnight run-log digest service documented with Architecture Decision Records (Hono + TypeScript + JSX). |
+
+### 🚀 Production & Private Systems
+
+| Project | Access | Highlights |
+|---|---|---|
+| [**GoalRival**](https://goalrival.com) | Live Product *(Private Repo)* | Production Next.js 16 + Supabase cycling platform; 60 test suites, 3 CI gates (`pr-recap-gate`, unit/E2E, 2-hour `ntfy` DB outage alerting), OSM/Wikipedia geospatial pipelines, and documented Postgres incident postmortems. |
+| [**GAMRAPP**](https://www.gamrapp.com) | Live Product *(Private Repo)* | Multi-platform game discovery app (Next.js / Drizzle / iOS / Android); engineered Steam OpenID + throttled catalogue sync, first-party event ingestion & weekly engagement analytics, 30-day Drizzle cache layer, and crawl-optimized pagination. |
+| **Kenning** | Private Research *(762 Tests)* | Empirical multimodal vision-model benchmark on fixed coastal cameras with blind human labeling, append-only scoring harnesses, and anti-leakage evaluation (core framework open-sourced in [**blind-vlm-eval**](https://github.com/CasterShell/blind-vlm-eval)). |
 
 ---
 
