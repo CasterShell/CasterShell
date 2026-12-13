@@ -23,7 +23,7 @@
 | Project | Access | Highlights |
 |---|---|---|
 | [**GoalRival**](https://goalrival.com) | Live Product *(Private Repo)* | Sole author (500+ commits, Next.js 16 + Supabase + Python): 5,000+ trails, ~1,252 prerendered pages, ~50-script OSM/Wikipedia ETL pipeline, resilient GPS ride recorder, 60 test suites, 3 CI gates, 2 Postgres outage postmortems, and open-redirect/privilege-escalation fixes. |
-| [**GAMRAPP**](https://www.gamrapp.com) | Live Product *(Private Repo)* | Multi-platform game discovery app (Next.js / Drizzle / iOS / Android): v2 LLM content pipeline (IGDB/Steam, 100/day cap), Steam import optimized from N+1 to 2 total queries, first-party engagement analytics, Resend/Firebase lifecycle messaging, and 13 parallel worktree PRs merged in 3 days. |
+| [**GAMRAPP**](https://www.gamrapp.com) | Live Product *(Private Repo)* | [▶ Watch the 24-second trailer](https://castershell.github.io/gamr-trailer/). Multi-platform game discovery app (Next.js / Drizzle / iOS / Android): v2 LLM content pipeline (IGDB/Steam, 100/day cap), Steam import optimized from N+1 to 2 total queries, first-party engagement analytics, Resend/Firebase lifecycle messaging, and 13 parallel worktree PRs merged in 3 days. |
 | **Kenning** | Private Research *(762 Tests)* | Empirical multimodal vision-model benchmark on fixed coastal cameras with blind human labeling, append-only scoring harnesses, and anti-leakage evaluation (core framework open-sourced in [**blind-vlm-eval**](https://github.com/CasterShell/blind-vlm-eval)). |
 
 ---
@@ -50,3 +50,4 @@
 
 * **LinkedIn:** [linkedin.com/in/kennethom](https://www.linkedin.com/in/kennethom/)
 * **Live Products:** [goalrival.com](https://goalrival.com) · [gamrapp.com](https://gamrapp.com)
+* **GAMR trailer:** [castershell.github.io/gamr-trailer](https://castershell.github.io/gamr-trailer/)
