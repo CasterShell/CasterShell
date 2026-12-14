@@ -6,6 +6,61 @@
 
 ---
 
+### ⚡ Recently Shipped — GAMR *(Private Production Repos)*
+
+Co-built [**GAMR**](https://www.gamrapp.com) — a game discovery and review platform live across Web, iOS, and Android (**200+ registered users**). Because GAMR's production repos are private, here is a 6-day shipping snapshot (**Dec 8–14, 2026 · 23 PRs · +22.9k LOC · 181 files**):
+
+**[→ Explore the Interactive Shipping Dossier](https://castershell.github.io/gamr-trailer/shipped/)** · **[▶ Watch 24s Trailer](https://castershell.github.io/gamr-trailer/)** · **[💬 See Discord `/gamr` App](https://castershell.github.io/gamr-trailer/discord/)** · **[🔎 13-Task SEO Indexation Handoff](https://castershell.github.io/gamr-indexation-handoff/)**
+
+<p align="left">
+  <a href="https://castershell.github.io/gamr-trailer/shipped/">
+    <img src="https://castershell.github.io/gamr-trailer/discord/shots/gamr-game-marathon.png" width="660" alt="Live /gamr game Discord card showing live Steam player counts, 7-day trend sparkline, GAMR rating, and one-tap shelf buttons" />
+  </a>
+</p>
+
+| Workstream | Stack | What Shipped |
+|---|---|---|
+| **Discord `/gamr` App & Visual Card Engine** | Next.js · Satori · Discord V2 | **9 merged PRs (+13.9k LOC):** ADR 0002, normalized `user_platform_accounts` schema, serverless `/gamr` commands, on-demand 1200×630 Swiss-editorial PNGs with live Steam sparklines, and `/connect/discord` OAuth intent resume. |
+| **Xbox Auth & Play History Import** | TypeScript · Drizzle · Xbox Live | **6 merged PRs (+5.0k LOC):** Executable API spikes, ADR 0003, paginated play-history ingestion with cross-edition playtime merging, OAuth token exchange, and additive migration. |
+| **Cross-Platform Drag-to-Reorder Lists** | Next.js · SwiftUI · Compose | **4 PRs (+1.0k LOC):** Shared `PUT /api/lists/[slug]/items/order` API (`409` stale guard) powering accessible web DnD, SwiftUI `DropDelegate`, and Jetpack Compose `LazyColumn` long-press reorder. |
+| **iOS Social Discovery & Interactive Mocks** | SwiftUI · XCTest · HTML | **3 PRs (+3.9k LOC):** Newest-first list sorting, curated Community Users tab with inline Follow, and 1-card Home Check-In + "Gamers Like You" snapshot validated first in 2,045 LOC of offline HTML prototypes. |
+| **Remotion 4 Trailer & Audio Swarm** | Remotion 4 · React 19 · FFmpeg | **3 rendered 24s MP4s** (16:9, 9:16, App Store) with a 120 BPM beat-locked soundtrack and synthesized custom outro SFX, published to GitHub Pages. |
+
+<details>
+<summary><strong>View full 23-PR shipping log (Dec 8–14, 2026)</strong></summary>
+
+<br />
+
+| Date | Repo & PR | State | Diff | Summary |
+|---|---|---|---|---|
+| 2026-12-14 | `GAMR-iOS #84` | Open | `+1,675 / -62` | Streamlined 1-card Home check-in + "Gamers Like You" snapshot routing to Community Users + 953-line HTML mock |
+| 2026-12-14 | `GAMR-iOS #83` | Open | `+2,147 / -24` | Curated Community Users tab discovery, optimistic inline Follow, XCTest suite + 1,092-line HTML mock |
+| 2026-12-14 | `GAMR-iOS #82` | Open | `+109 / -8` | Sort Community and Profile lists newest-first by `createdAt` + unit tests |
+| 2026-12-13 | `GAMR-Android #41` | Open | `+245 / -28` | Native Jetpack Compose press-and-hold drag reorder with edge auto-scroll & rollback |
+| 2026-12-13 | `GAMR-iOS #81` | Open | `+153 / -1` | Native SwiftUI `onDrag`/`onDrop` `DropDelegate` list reorder with flush-on-disappear & rollback |
+| 2026-12-13 | `Gamr-Next #245` | Open | `+428 / -76` | Accessible Web drag-to-reorder (touch long-press, 8px mouse threshold, full keyboard DnD) |
+| 2026-12-13 | `Gamr-Next #244` | Open | `+193 / -2` | Owner-only `PUT /api/lists/[slug]/items/order` API contract with `409` conflict checks |
+| 2026-12-12 | `Gamr-Next #241` | Merged | `+1,034 / -220` | Dedicated `/connect/discord` onboarding flow with post-OAuth intent resume & bfcache reset |
+| 2026-12-12 | `Gamr-Next #240` | Merged | `+709 / -422` | Swiss × Editorial cover-tint card redesign, zero-fetch bundled Inter + Latin-Ext fonts & 1-row shelf/rate bar |
+| 2026-12-12 | `Gamr-Next #239` | Merged | `+2,848 / -114` | On-demand Visual Hero `/gamr game` PNG renderer with live Steam charts, 7-day sparkline & Components V2 |
+| 2026-12-12 | `Gamr-Next #238` | Merged | `+52 / -12` | Fix Vercel ignore-build step skipping code PRs whose trailing commit is docs-only |
+| 2026-12-12 | `Gamr-Next #237` | Merged | `+1,323 / -44` | Xbox shared server foundation: feature flags, sign-in token exchange, migration `0038`, placeholder rules |
+| 2026-12-12 | `Gamr-Next #236` | Merged | `+22 / -17` | Align Xbox handoff and ADRs with verified email ruling |
+| 2026-12-12 | `Gamr-Next #235` | Merged | `+97 / -12` | Continuation-token pagination (loop-safe) for fallback Xbox play history |
+| 2026-12-10 | `Gamr-Next #232` | Merged | `+824 / -0` | Xbox play history fetcher, title cleaning & cross-edition playtime summation |
+| 2026-12-10 | `Gamr-Next #230` | Merged | `+1,187 / -2` | ADR 0003 + executable auth/history spikes + cross-platform Web/iOS/Android task plan |
+| 2026-12-10 | `Gamr-Next #228` | Merged | `+3 / -1` | Sync ADR 0002 verified Discord username override rule with merged code |
+| 2026-12-09 | `Gamr-Next #225` | Merged | `+8 / -8` | Sync ADR 0002 feature flags and rollback steps with `main` |
+| 2026-12-09 | `Gamr-Next #224` | Merged | `+68 / -0` | Codify DB-migration-first merge & deploy protocol as a reusable agent skill |
+| 2026-12-09 | `Gamr-Next #223` | Merged | `+3,508 / -258` | Cohesive multi-platform `<ProviderButtons />`, profile visibility controls & dynamic 1200×630 Discord OG embeds |
+| 2026-12-09 | `Gamr-Next #222` | Merged | `+3,903 / -21` | Normalized `user_platform_accounts` schema, Discord OAuth + connections & serverless `/gamr` app |
+| 2026-12-09 | `Gamr-Next #221` | Merged | `+793 / -0` | ADR 0002 for Discord sign-in, `/gamr` app & platform accounts + verification spike |
+| 2026-12-08 | `Gamr-Next #220` | Merged | `+1,558 / -0` | Research synthesis & spike evaluating Microsoft Xbox CLI and Xbox Live game history APIs |
+
+</details>
+
+---
+
 ### 🤖 Open-Source AI Engineering & Systems Projects
 
 | Project | Focus | Highlights |
@@ -23,7 +78,7 @@
 | Project | Access | Highlights |
 |---|---|---|
 | [**GoalRival**](https://goalrival.com) | Live Product *(Private Repo)* | Sole author (500+ commits, Next.js 16 + Supabase + Python): 5,000+ trails, ~1,252 prerendered pages, ~50-script OSM/Wikipedia ETL pipeline, resilient GPS ride recorder, 60 test suites, 3 CI gates, 2 Postgres outage postmortems, and open-redirect/privilege-escalation fixes. |
-| [**GAMRAPP**](https://www.gamrapp.com) | Live Product *(Private Repo)* | [▶ Watch the 24-second trailer](https://castershell.github.io/gamr-trailer/) · [See the Discord app](https://castershell.github.io/gamr-trailer/discord/). Multi-platform game discovery app (Next.js / Drizzle / iOS / Android): v2 LLM content pipeline (IGDB/Steam, 100/day cap), Steam import optimized from N+1 to 2 total queries, first-party engagement analytics, Resend/Firebase lifecycle messaging, and 13 parallel worktree PRs merged in 3 days. |
+| [**GAMRAPP**](https://www.gamrapp.com) | Live Product *(Private Repo)* | [Interactive Dossier](https://castershell.github.io/gamr-trailer/shipped/) · [▶ Trailer](https://castershell.github.io/gamr-trailer/) · [Discord App](https://castershell.github.io/gamr-trailer/discord/) · [SEO Handoff](https://castershell.github.io/gamr-indexation-handoff/). Multi-platform game discovery platform (Next.js / Drizzle / iOS / Android, 200+ users): cost-capped LLM content pipeline (IGDB/Steam, 100/day cap), Steam import optimized from N+1 to 2 total queries, first-party engagement analytics, Resend/Firebase lifecycle messaging, Discord `/gamr` visual cards, and Xbox play-history import. |
 | **Kenning** | Private Research *(762 Tests)* | Empirical multimodal vision-model benchmark on fixed coastal cameras with blind human labeling, append-only scoring harnesses, and anti-leakage evaluation (core framework open-sourced in [**blind-vlm-eval**](https://github.com/CasterShell/blind-vlm-eval)). |
 
 ---
@@ -50,4 +105,4 @@
 
 * **LinkedIn:** [linkedin.com/in/kennethom](https://www.linkedin.com/in/kennethom/)
 * **Live Products:** [goalrival.com](https://goalrival.com) · [gamrapp.com](https://gamrapp.com)
-* **GAMR trailer:** [castershell.github.io/gamr-trailer](https://castershell.github.io/gamr-trailer/)
+* **GAMR Showcase:** [Shipping Dossier](https://castershell.github.io/gamr-trailer/shipped/) · [24s Trailer](https://castershell.github.io/gamr-trailer/) · [Discord App](https://castershell.github.io/gamr-trailer/discord/) · [SEO Handoff](https://castershell.github.io/gamr-indexation-handoff/)
